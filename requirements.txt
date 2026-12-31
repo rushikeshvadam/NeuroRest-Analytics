@@ -1,8 +1,11 @@
+streamlit
 pandas
 numpy
-seaborn
-matplotlib
-streamlit
-openpyxl
-joblib
 scikit-learn
+scipy
+joblib
+plotly
+jinja2
+threadpoolctl
+matplotlib
+seaborn
